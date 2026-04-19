@@ -1,0 +1,20 @@
+1.What is difficulty of my project and how much time would it take to make it completely.
+2.give 2 to 3 suggestions of dividing the tasks between 2 people .
+3.give all the functionalities that are needed to be implemented.
+4.Which type of basic data structures would be required.
+5.Make a class diagram.
+6.Generate a boilerplate code for SFML.
+7.How to work with zoom focus in SFML
+8.How to enable hovering.
+9.Help me in creating buttons for my main menu and displaying them.
+10.How to draw a straight and a dotted line between two points.
+11.How to run a sound file in sfml
+12.Why is my text not displaying.
+13.How do i give different colors to my edges.
+14.Generate images of small boats in different colors.
+15.Find the errors.
+16.Explain what my instructor requires in the docking and layover.
+17.I have implemented the code of Dijkstra’s algorithm. Now tell the logic of integrating it with my project.
+18.What is the best approach for my whole project whether creating all the data structures using templates or just simple data structures  will using templates  make it complex because there is no use of different data types in the project?
+19.What is the difference between MinHeap and PriorityQueue, and which should I prefer to use in my project according to the requirements?
+20.Is it suitable to read the data from the file directly into the variables of the tree, or should I make separate variables and functions to read data from the file and then assign them to the tree members for easy input validation from the file?
